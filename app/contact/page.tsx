@@ -1,7 +1,7 @@
 import { Mail, MapPin, Clock } from "lucide-react";
 import { ContactForm } from "./contact-form";
 
-export const metadata = { title: "Contact FORMA — Reach Our E-Commerce Support Team", description: "Contact the FORMA team for order inquiries, product questions, or partnership opportunities. Submit your message directly through our contact form for a fast" };
+export const metadata = { title: "Contact — FORMA", description: "Get in touch with the FORMA team." };
 
 export default function ContactPage() {
   return <main>
