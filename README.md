@@ -46,6 +46,33 @@ A responsive, premium-style shopping website built with Next.js App Router, Reac
 
 6. Open http://localhost:3000
 
+## Deploy to Vercel
+
+This app queries the database on every request, so it needs a hosted PostgreSQL
+database. A local SQLite file will not work on Vercel — the filesystem there is
+ephemeral and read-only.
+
+1. Create a free PostgreSQL database (Neon, Supabase or Vercel Postgres).
+2. In Vercel, go to **Settings → Environment Variables** and add:
+
+   ```env
+   DATABASE_URL="postgresql://USER:PASSWORD@HOST/DB?sslmode=require"
+   ```
+
+   Add it to Production, Preview and Development, then redeploy.
+3. Create the tables and seed the data against the hosted database:
+
+   ```bash
+   npx prisma db push
+   npm run db:seed
+   ```
+
+   Run these locally with `DATABASE_URL` temporarily set to the hosted string.
+
+If the deployed site shows "Application error: a server-side exception has
+occurred", it almost always means `DATABASE_URL` is missing or unreachable.
+Check the runtime logs in the Vercel dashboard.
+
 ## Important before production
 - The checkout is a demo order flow, not a payment integration.
 - Add Stripe, PayPal or your preferred payment gateway before accepting payments.
