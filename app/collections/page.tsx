@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 
 export const dynamic = "force-dynamic";
-export const metadata = { title: "Collections — FORMA", description: "Explore the FORMA collections by category." };
+export const metadata = { title: "Collections — Echo Ecom", description: "Explore the Echo Ecom collections by category." };
 
 export default async function CollectionsPage() {
   const products = await prisma.product.findMany({ orderBy: { createdAt: "desc" } });

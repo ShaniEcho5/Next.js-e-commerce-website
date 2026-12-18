@@ -1,4 +1,4 @@
-# FORMA — Modern Next.js Commerce Starter
+# Echo Ecom — Modern Next.js Commerce Starter
 
 A responsive, premium-style shopping website built with Next.js App Router, React, TypeScript, Prisma and PostgreSQL.
 

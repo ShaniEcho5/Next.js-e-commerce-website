@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { ArrowRight, Leaf, Hammer, Clock } from "lucide-react";
 
-export const metadata = { title: "Our story — FORMA", description: "Why we believe the things we live with should earn their place." };
+export const metadata = { title: "Our story — Echo Ecom", description: "Why we believe the things we live with should earn their place." };
 
 export default function OurStoryPage() {
   return <main>
-    <section className="page-head"><div className="container"><p className="eyebrow">THE FORMA POINT OF VIEW</p><h1>Less, but <em>better.</em></h1><p className="muted">We believe the things we live with should earn their place.</p></div></section>
+    <section className="page-head"><div className="container"><p className="eyebrow">THE ECHO ECOM POINT OF VIEW</p><h1>Less, but <em>better.</em></h1><p className="muted">We believe the things we live with should earn their place.</p></div></section>
 
     <section className="section container story-split">
       <div className="story-copy">

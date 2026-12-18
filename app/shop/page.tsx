@@ -3,7 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { ProductCard } from "@/components/product-card";
 
 export const dynamic = "force-dynamic";
-export const metadata = { title: "Shop — FORMA", description: "Browse every considered essential in the FORMA collection." };
+export const metadata = { title: "Shop — Echo Ecom", description: "Browse every considered essential in the Echo Ecom collection." };
 
 export default async function ShopPage({ searchParams }: { searchParams: Promise<{ category?: string }> }) {
   const { category } = await searchParams;

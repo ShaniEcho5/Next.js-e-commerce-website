@@ -1,7 +1,7 @@
 import { Mail, MapPin, Clock } from "lucide-react";
 import { ContactForm } from "./contact-form";
 
-export const metadata = { title: "Contact — FORMA", description: "Get in touch with the FORMA team." };
+export const metadata = { title: "Contact — Echo Ecom", description: "Get in touch with the Echo Ecom team." };
 
 export default function ContactPage() {
   return <main>
@@ -10,7 +10,7 @@ export default function ContactPage() {
     <section className="section container contact-layout">
       <ContactForm/>
       <aside className="contact-details">
-        <div className="contact-item"><Mail size={19}/><div><strong>Email</strong><span>hello@forma.studio</span></div></div>
+        <div className="contact-item"><Mail size={19}/><div><strong>Email</strong><span>hello@echoecom.com</span></div></div>
         <div className="contact-item"><MapPin size={19}/><div><strong>Studio</strong><span>14 Maker&apos;s Lane<br/>London, E2 8HD</span></div></div>
         <div className="contact-item"><Clock size={19}/><div><strong>Hours</strong><span>Monday to Friday<br/>9:00 — 17:30 GMT</span></div></div>
         <p className="muted contact-note">We reply to most messages within one working day.</p>
