@@ -24,6 +24,13 @@ export default function OurStoryPage() {
         <div className="value-card"><Clock size={22}/><strong>Built to stay</strong><p>Designed for the long middle of a product&apos;s life, not just the first week.</p></div>
       </div>
     </section>
+      <section className="story container" id="packaging">
+      <p className="eyebrow">THOUGHTFUL FROM THE INSIDE OUT</p>
+      <h2>Less waste.<br/><em>More care.</em></h2>
+      <p>Every order ships in recyclable, plastic-free packaging sized to fit — no oversized boxes, no unnecessary filler. We use soy-based inks, compostable mailers and FSC-certified card so your unboxing doesn&apos;t cost the earth.</p>
+      <p><Link className="btn btn-dark" href="/shop">Shop sustainably <ArrowRight size={17}/></Link></p>
+    </section>
+
 
     <section className="story container" id="story">
       <p className="eyebrow">A MORE MINDFUL HOME</p>
