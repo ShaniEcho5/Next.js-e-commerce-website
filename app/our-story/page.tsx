@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Leaf, Hammer, Clock } from "lucide-react";
 
-export const metadata = { title: "Our story — Echo Ecom", description: "Why we believe the things we live with should earn their place." };
+export const metadata = { title: "Our Story — Echo Ecom | Purpose-Driven E-Commerce", description: "Echo Ecom was built on one belief: the things we live with should earn their place. See how that philosophy shapes every product we curate and sell." };
 
 export default function OurStoryPage() {
   return <main>
